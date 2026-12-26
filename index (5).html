@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khelo BD</title>
+<style>
+body{margin:0;background:#eef1f4;color:#14202e;font-family:sans-serif}
+main{max-width:480px;margin:auto;padding:20px 16px}
+h1{color:#b83d00;margin:0 0 12px}
+.m{background:#fff;border-left:6px solid #b83d00;border-radius:8px;padding:14px;margin:12px 0}
+h2{margin:0 0 4px;font-size:1.15rem}
+input,button{box-sizing:border-box;font:inherit;width:100%;padding:10px;border-radius:6px;margin-top:8px}
+input{border:1px solid #566578}
+button{border:0;background:#b83d00;color:#fff;font-weight:700}
+</style></head><body><main>
+<h1>Khelo BD</h1>
+<button id="auth">Google দিয়ে লগইন</button>
+<p id="note">জয়েন করতে আগে লগইন করুন। সব ম্যাচ ফ্রি।</p>
+<div id="list"></div>
+<section id="admin" hidden><h2>অ্যাডমিন: কে জয়েন করেছে</h2><div id="rows"></div></section>
+</main>
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getAuth,GoogleAuthProvider,signInWithPopup,signOut,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import {getFirestore,doc,getDoc,setDoc,collection,onSnapshot} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+const app=initializeApp({apiKey:"AIzaSyBQcYy0E1TDSpwiZoxm3d6L7s7qvCKqDXA",authDomain:"khelo-bd-52b73.firebaseapp.com",projectId:"khelo-bd-52b73",appId:"1:1057098675870:web:08f2b33cc135f5bccead8f"});
+const auth=getAuth(app),db=getFirestore(app);
+const ADMIN='jjunaid78900@gmail.com';
+const matches=[['br','ব্যাটল রয়্যাল (সলো)','রাত ৮টা'],['cs','ক্ল্যাশ স্কোয়াড ৪ বনাম ৪','রাত ৯টা'],['lw','লোন উলফ ১ বনাম ১','রাত ১০টা']];
+const $=id=>document.getElementById(id),cards={};let stop=null;
+for(const [id,name,time] of matches){
+const f=document.createElement('form');f.className='m';
+f.innerHTML=`<h2>${name}</h2><div>${time}, ফ্রি এন্ট্রি</div><input required inputmode="numeric" pattern="[0-9]{6,14}" title="৬ থেকে ১৪টি ইংরেজি সংখ্যা" placeholder="ফ্রি ফায়ার আইডি (UID)"><button>জয়েন করুন</button><p></p>`;
+const st=f.querySelector('p');cards[id]=st;
+f.onsubmit=async e=>{e.preventDefault();const u=auth.currentUser;
+if(!u){st.textContent='আগে উপরে লগইন করুন।';return}
+const v=f.querySelector('input').value;
+try{await setDoc(doc(db,'joins',u.uid),{[id]:v},{merge:true});st.textContent='জয়েন হয়েছে: '+v}
+catch(err){st.textContent='জয়েন হয়নি: '+err.code}};
+$('list').appendChild(f)}
+$('auth').onclick=async()=>{try{auth.currentUser?await signOut(auth):await signInWithPopup(auth,new GoogleAuthProvider())}catch(e){$('note').textContent='লগইন হয়নি: '+e.code}};
+onAuthStateChanged(auth,async u=>{
+if(stop){stop();stop=null}
+$('admin').hidden=true;$('rows').textContent='';
+for(const k in cards)cards[k].textContent='';
+$('auth').textContent=u?'লগআউট':'Google দিয়ে লগইন';
+$('note').textContent=u?'লগইন আছে: '+u.email:'জয়েন করতে আগে লগইন করুন। সব ম্যাচ ফ্রি।';
+if(!u)return;
+try{const s=await getDoc(doc(db,'joins',u.uid));if(s.exists())for(const [k,v] of Object.entries(s.data()))if(cards[k])cards[k].textContent='জয়েন হয়েছে: '+v}catch(e){}
+if(u.email!==ADMIN)return;
+$('admin').hidden=false;
+stop=onSnapshot(collection(db,'joins'),q=>{$('rows').textContent='';
+for(const [id,name] of matches){const ids=q.docs.map(d=>d.data()[id]).filter(Boolean);
+const p=document.createElement('p');p.textContent=name+' ('+ids.length+' জন): '+(ids.join(', ')||'কেউ নেই');$('rows').appendChild(p)}},
+e=>{$('rows').textContent='তালিকা আনা যায়নি: '+e.code})});
+</script></body></html>
