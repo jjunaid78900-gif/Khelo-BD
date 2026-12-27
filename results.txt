@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khelo BD</title>
+<style>
+body{margin:0;background:#eef1f4;color:#14202e;font-family:sans-serif}
+main{max-width:480px;margin:auto;padding:20px 16px}
+h1{color:#b83d00;margin:0 0 12px}
+.m{background:#fff;border-left:6px solid #b83d00;border-radius:8px;padding:14px;margin:12px 0}
+h2{margin:0 0 4px;font-size:1.15rem}
+input,button{box-sizing:border-box;font:inherit;width:100%;padding:10px;border-radius:6px;margin-top:8px}
+input{border:1px solid #566578}
+button{border:0;background:#b83d00;color:#fff;font-weight:700}
+main{padding-bottom:90px}
+.n{background:linear-gradient(90deg,#f96f32,#fbc037);color:#fff;border-radius:18px;padding:12px 16px;margin:12px 0;font-weight:700}
+h3{text-align:center;margin:18px 0 8px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.c{margin:0;padding:6px;background:#fff;color:#14202e;border-radius:18px;box-shadow:0 2px 6px #0003}
+.p{position:relative;aspect-ratio:8/5;border-radius:14px;overflow:hidden;display:grid;place-items:center;color:#fff;font-size:1.2rem;background:linear-gradient(135deg,#2b1055,#c2410c)}
+.p img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.c small{display:block;padding:8px;color:#566578}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#f1ecf8}
+nav button{margin:0;background:none;color:#14202e;border-radius:0;font-size:.85rem;padding:14px 2px}
+nav button.on{color:#b83d00;background:#e6defa}
+[hidden]{display:none!important}
+.p svg{position:absolute;inset:0;width:100%;height:100%}
+.p b{position:absolute;bottom:0;left:0;right:0;padding:4px;background:#0009;font-size:1rem;text-align:center}
+.tabs{display:flex;gap:8px}.tabs button{background:#c5cae9;color:#000;font-size:.85rem}.tabs button.on{background:#b83d00;color:#fff}
+.hd{background:linear-gradient(120deg,#29b6f6,#44598f);color:#fff;border-radius:18px;padding:16px;text-align:center}
+.hd img{width:72px;height:72px;border-radius:50%;display:block;margin:0 auto 6px}.st{display:flex;justify-content:space-around;margin-top:10px}.st b{display:block}
+details{background:#fff;border-radius:10px;padding:14px;margin:8px 0}
+</style></head><body><main>
+<h1>Khelo BD</h1>
+<div id="home"><div class="n">📢 সব ম্যাচ এখন ফ্রি। জয়েন করতে Profile থেকে লগইন করুন।</div><h3>BR MATCH &amp; CLASH SQUAD</h3><div class="g"><button type="button" class="c" data-k="br"><div class="p"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="160" height="100" fill="#7c2d12"/><path d="M0 100L95 0h65L65 100Z" fill="#ea580c"/><g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M50 34Q80 0 110 34Z" fill="#fbbf24"/><path d="M50 34L76 56M110 34L84 56M80 34v20"/><circle cx="80" cy="60" r="5" fill="#fff"/></g></svg><b>Battle Royale</b><img src="br.jpg" alt="" onerror="this.remove()"></div><small>ম্যাচ দেখুন</small></button><button type="button" class="c" data-k="cs"><div class="p"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="160" height="100" fill="#450a0a"/><path d="M0 100L95 0h65L65 100Z" fill="#b91c1c"/><g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M55 12l22 8v18q0 18-22 26-22-8-22-26V20z" fill="#1e3a8a"/><path d="M105 12l22 8v18q0 18-22 26-22-8-22-26V20z" fill="#f59e0b"/></g></svg><b>Clash Squad</b><img src="cs.jpg" alt="" onerror="this.remove()"></div><small>ম্যাচ দেখুন</small></button></div><h3>LONE WOLF &amp; CS 2VS2</h3><div class="g"><button type="button" class="c" data-k="lw"><div class="p"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="160" height="100" fill="#0f172a"/><path d="M0 100L95 0h65L65 100Z" fill="#0369a1"/><g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="80" cy="38" r="24"/><path d="M80 6v18M80 52v18M48 38h18M94 38h18"/><circle cx="80" cy="38" r="4" fill="#fff"/></g></svg><b>Lone Wolf</b><img src="lw.jpg" alt="" onerror="this.remove()"></div><small>ম্যাচ দেখুন</small></button><button type="button" class="c" data-k="cs2" disabled><div class="p"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="160" height="100" fill="#3b0764"/><path d="M0 100L95 0h65L65 100Z" fill="#7e22ce"/><g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="34" cy="28" r="9"/><circle cx="56" cy="28" r="9"/><circle cx="104" cy="28" r="9"/><circle cx="126" cy="28" r="9"/><path d="M73 22l14 40M87 22L73 62"/></g></svg><b>CS 2 vs 2</b><img src="cs2.jpg" alt="" onerror="this.remove()"></div><small>শীঘ্রই আসছে</small></button></div><h3>SURVIVAL &amp; FREE MATCH</h3><div class="g"><button type="button" class="c" data-k="sv" disabled><div class="p"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="160" height="100" fill="#14532d"/><path d="M0 100L95 0h65L65 100Z" fill="#16a34a"/><g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M40 66L80 14l40 52zM80 40l-14 26h28z"/><circle cx="128" cy="20" r="9" fill="#fde047"/></g></svg><b>Survival</b><img src="sv.jpg" alt="" onerror="this.remove()"></div><small>শীঘ্রই আসছে</small></button><button type="button" class="c" data-k="free" disabled><div class="p"><svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="160" height="100" fill="#831843"/><path d="M0 100L95 0h65L65 100Z" fill="#db2777"/><g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M52 34h56v34H52zM46 22h68v12H46zM80 22v46M80 22q-30-22-20 0M80 22q30-22 20 0"/></g></svg><b>Free Match</b><img src="free.jpg" alt="" onerror="this.remove()"></div><small>শীঘ্রই আসছে</small></button></div></div>
+<div id="list" hidden></div>
+<div id="mine" hidden><h3>MY MATCHES</h3><div id="my"></div></div>
+<div id="results" hidden><h3>Result</h3><div id="tabs" class="tabs"></div><div id="res"></div></div>
+<div id="profile" hidden><div class="hd"><img id="pic" alt="" hidden><b id="uname">অতিথি</b><div class="st"><span><b id="cj">0</b>ম্যাচ জয়েন করেছেন</span><span><b id="cw">0</b>জিতেছেন</span></div></div>
+<details><summary>👤 Profile</summary><p id="info">লগইন করা নেই।</p></details>
+<details><summary>📘 All Rules</summary><p>১. সব ম্যাচ ফ্রি।<br>২. সঠিক ফ্রি ফায়ার আইডি দিন।<br>৩. হ্যাক বা চিট ব্যবহার করলে বাদ।<br>৪. ম্যাচের ১০ মিনিট আগে প্রস্তুত থাকুন।</p></details>
+<button id="auth">Google দিয়ে লগইন</button><p id="note">জয়েন করতে আগে লগইন করুন।</p>
+<section id="admin" hidden><h2>অ্যাডমিন: কে জয়েন করেছে</h2><div id="rows"></div></section></div>
+</main>
+<nav><button data-t="home" class="on">🎮<br>Play</button><button data-t="mine">📋<br>My Matches</button><button data-t="results">📊<br>Results</button><button data-t="profile">👤<br>Profile</button></nav>
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getAuth,GoogleAuthProvider,signInWithPopup,signOut,onAuthStateChanged} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+import {getFirestore,doc,getDoc,setDoc,collection,onSnapshot} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+const app=initializeApp({apiKey:"AIzaSyBQcYy0E1TDSpwiZoxm3d6L7s7qvCKqDXA",authDomain:"khelo-bd-52b73.firebaseapp.com",projectId:"khelo-bd-52b73",appId:"1:1057098675870:web:08f2b33cc135f5bccead8f"});
+const auth=getAuth(app),db=getFirestore(app);
+const ADMIN='jjunaid78900@gmail.com';
+const matches=[['br','ব্যাটল রয়্যাল (সলো)','রাত ৮টা'],['cs','ক্ল্যাশ স্কোয়াড ৪ বনাম ৪','রাত ৯টা'],['lw','লোন উলফ ১ বনাম ১','রাত ১০টা']];
+const $=id=>document.getElementById(id),cards={};let stop=null;
+for(const [id,name,time] of matches){
+const f=document.createElement('form');f.className='m';
+f.innerHTML=`<h2>${name}</h2><div>${time}, ফ্রি এন্ট্রি</div><input required inputmode="numeric" pattern="[0-9]{6,14}" title="৬ থেকে ১৪টি ইংরেজি সংখ্যা" placeholder="ফ্রি ফায়ার আইডি (UID)"><button>জয়েন করুন</button><p></p>`;
+f.id='f-'+id;const st=f.querySelector('p');cards[id]=st;
+f.onsubmit=async e=>{e.preventDefault();const u=auth.currentUser;
+if(!u){st.textContent='আগে Profile থেকে লগইন করুন।';return}
+const v=f.querySelector('input').value;
+try{await setDoc(doc(db,'joins',u.uid),{[id]:v},{merge:true});st.textContent='জয়েন হয়েছে: '+v;mine[id]=v;draw()}
+catch(err){st.textContent='জয়েন হয়নি: '+err.code}};
+$('list').appendChild(f)}
+function show(tab,key){for(const t of ['home','list','mine','results','profile'])$(t).hidden=t!==tab;
+for(const [id] of matches)$('f-'+id).hidden=!!key&&id!==key;
+document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===(tab==='list'?'home':tab)));scrollTo(0,0)}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.t));
+document.querySelectorAll('.c').forEach(b=>b.onclick=()=>show('list',b.dataset.k));
+let mine={},results=[],tab='br';
+function line(box,text){const p=document.createElement('p');p.className='m';p.textContent=text;$(box).appendChild(p)}
+function draw(){$('my').textContent='';let n=0,w=0;
+for(const [id,name,time] of matches)if(mine[id]){n++;line('my',name+' • '+time+' • আইডি: '+mine[id])}
+if(!n)line('my',auth.currentUser?'কোনো ম্যাচ পাওয়া যায়নি':'আগে Profile থেকে লগইন করুন');
+for(const [k,,uid] of results)if(uid&&mine[k]===uid)w++;
+$('cj').textContent=n;$('cw').textContent=w;
+$('res').textContent='';const r=results.filter(x=>x[0]===tab);
+for(const [,date,uid] of r)line('res',date+' • বিজয়ী: '+uid);
+if(!r.length)line('res','এখনো কোনো ফলাফল নেই')}
+for(const [id,label] of [['br','BR MATCH'],['cs','CLASH SQUAD'],['lw','LONE WOLF']]){
+const b=document.createElement('button');b.textContent=label;b.className=id===tab?'on':'';
+b.onclick=()=>{tab=id;for(const x of $('tabs').children)x.classList.toggle('on',x===b);draw()};$('tabs').appendChild(b)}
+fetch('results.txt',{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{results=t.split('\n').map(l=>l.split('|').map(x=>x.trim())).filter(x=>x.length===3);draw()}).catch(()=>{});
+$('auth').onclick=async()=>{try{auth.currentUser?await signOut(auth):await signInWithPopup(auth,new GoogleAuthProvider())}catch(e){$('note').textContent='লগইন হয়নি: '+e.code}};
+onAuthStateChanged(auth,async u=>{
+if(stop){stop();stop=null}
+$('admin').hidden=true;$('rows').textContent='';
+for(const k in cards)cards[k].textContent='';
+mine={};draw();
+$('uname').textContent=u?(u.displayName||'খেলোয়াড়'):'অতিথি';
+$('pic').hidden=!u?.photoURL;if(u?.photoURL)$('pic').src=u.photoURL;
+$('info').textContent=u?(u.displayName||'')+' • '+u.email:'লগইন করা নেই।';
+$('auth').textContent=u?'লগআউট':'Google দিয়ে লগইন';
+$('note').textContent=u?'লগইন আছে: '+u.email:'জয়েন করতে আগে লগইন করুন। সব ম্যাচ ফ্রি।';
+if(!u)return;
+try{const s=await getDoc(doc(db,'joins',u.uid));if(s.exists())for(const [k,v] of Object.entries(s.data()))if(cards[k]){cards[k].textContent='জয়েন হয়েছে: '+v;mine[k]=v}}catch(e){}
+draw();
+if(u.email!==ADMIN)return;
+$('admin').hidden=false;
+stop=onSnapshot(collection(db,'joins'),q=>{$('rows').textContent='';
+for(const [id,name] of matches){const ids=q.docs.map(d=>d.data()[id]).filter(Boolean);
+const p=document.createElement('p');p.textContent=name+' ('+ids.length+' জন): '+(ids.join(', ')||'কেউ নেই');$('rows').appendChild(p)}},
+e=>{$('rows').textContent='তালিকা আনা যায়নি: '+e.code})});
+</script></body></html>
